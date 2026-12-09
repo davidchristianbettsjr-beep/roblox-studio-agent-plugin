@@ -1,0 +1,6 @@
+std = "roblox"
+
+[lints]
+# Config modules intentionally return big literal tables; shadowing is used for
+# narrowing in a few places. Everything else stays at the default severity.
+shadowing = "allow"

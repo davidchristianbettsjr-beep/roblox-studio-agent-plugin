@@ -1,0 +1,5 @@
+# Lint settings for the Lune tests. Run from this folder: `selene .`
+std = "roblox+lune_specs"
+
+[lints]
+shadowing = "allow"

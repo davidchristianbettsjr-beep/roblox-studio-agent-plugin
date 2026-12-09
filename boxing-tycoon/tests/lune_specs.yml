@@ -1,0 +1,12 @@
+---
+# Globals that tests/run.luau gives every spec file.
+name: lune_specs
+globals:
+  describe:
+    any: true
+  it:
+    any: true
+  expect:
+    any: true
+  world:
+    any: true
